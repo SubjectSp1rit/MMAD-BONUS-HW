@@ -1,0 +1,51 @@
+document_id,entity,gold_answer,predicted_label_sklearn,predicted_label_deepseek
+brexit_ru_file_1000,Brexit,EVT,EVT,EVT
+brexit_ru_file_1000,The Guardian,PRO,PRO,PRO
+brexit_ru_file_1000,Борис Джонсон,PER,PER,PER
+brexit_ru_file_1000,Бориса Джонсона,PER,PER,PER
+brexit_ru_file_1000,Бориса,PER,PER,PER
+brexit_ru_file_1000,Великобритании,LOC,LOC,LOC
+brexit_ru_file_1000,Джонсон,PER,PER,PER
+brexit_ru_file_1000,Дэвид Дэвис,PER,PER,PER
+brexit_ru_file_1000,ЕС,ORG,ORG,ORG
+brexit_ru_file_1000,МИД Соединенного Королевства,ORG,ORG,ORG
+brexit_ru_file_1000,Подробности.ua,PRO,ORG,PRO
+brexit_ru_file_1000,Стив Бейкер,PER,PER,PER
+brexit_ru_file_1000,Тереза Мэй,PER,PER,PER
+brexit_ru_file_1000,УНН,ORG,ORG,LOC
+brexit_ru_file_1004,Brexit,EVT,EVT,EVT
+brexit_ru_file_1004,Борис Джонсон,PER,PER,PER
+brexit_ru_file_1004,Германии,LOC,LOC,LOC
+brexit_ru_file_1004,Джонсон,PER,PER,PER
+brexit_ru_file_1004,Джонсона,PER,PER,PER
+brexit_ru_file_1004,Дэвид Дэвис,PER,PER,PER
+brexit_ru_file_1004,Дэвис,PER,PER,PER
+brexit_ru_file_1004,ЕС,ORG,ORG,ORG
+brexit_ru_file_1004,Евросоюзом,ORG,ORG,ORG
+brexit_ru_file_1004,Западных Балкан,LOC,PER,LOC
+brexit_ru_file_1004,Консервативной партии,ORG,ORG,ORG
+brexit_ru_file_1004,Лондоне,LOC,LOC,LOC
+brexit_ru_file_1004,МИД Великобритании,ORG,LOC,ORG
+brexit_ru_file_1004,МИД,ORG,ORG,ORG
+brexit_ru_file_1004,Мэй,PER,PER,PER
+brexit_ru_file_1004,Польши,LOC,LOC,LOC
+brexit_ru_file_1004,ТАСС,ORG,ORG,ORG
+brexit_ru_file_1004,Терезы Мэй,PER,PER,PER
+brexit_ru_file_1011,Brexit,EVT,EVT,EVT
+brexit_ru_file_1011,The Guardian,PRO,PRO,PRO
+brexit_ru_file_1011,Борис Джонсон,PER,PER,PER
+brexit_ru_file_1011,Бориса Джонсона,PER,PER,PER
+brexit_ru_file_1011,Борисом Джонсоном,PER,PER,PER
+brexit_ru_file_1011,Великобританией,LOC,LOC,LOC
+brexit_ru_file_1011,Великобритании,LOC,LOC,LOC
+brexit_ru_file_1011,Джонсона,PER,PER,EVT
+brexit_ru_file_1011,Джонсоном,PER,PER,PER
+brexit_ru_file_1011,Дэвид Дэвис,PER,PER,PER
+brexit_ru_file_1011,Дэвисом,PER,PER,PER
+brexit_ru_file_1011,ЕС,ORG,ORG,ORG
+brexit_ru_file_1011,Евросоюза,ORG,ORG,ORG
+brexit_ru_file_1011,Мэй,PER,PER,PER
+brexit_ru_file_1011,Палате общин,ORG,ORG,ORG
+brexit_ru_file_1011,Тереза Мэй,PER,PER,PER
+brexit_ru_file_1011,Терезу Мэй,PER,PER,PER
+brexit_ru_file_1011,Терезы Мэй,PER,PER,PER
